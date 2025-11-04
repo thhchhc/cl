@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="success.css">
+</head>
+<body>
+
+    <div class="pad">
+    <div class="container">
+        <div class="container_element">
+
+
+
+            <div class="one">
+                <img src="IMAGE/logo_large-q2-7e978c03f34cdb436c37dc9e80151a4d.png" alt="">
+            </div>
+
+            <p class="bordergray"></p>
+
+
+            <!-- SEPERATE CONTAINER -->
+            <div class="container_seperate">
+
+                <div class="login_part">
+
+                    <div class="second_one">
+                        <img src="IMAGE/IMG_0962.PNG" alt="" class="succeessimg">
+                        <p>Success</p>
+                    </div>
+                    <div class="nofurther">
+                        <p>No Further action is required. you will recieve a call back in 24-72 hours</p>
+                    </div>
+                    <div class="second_three">
+                        <button id="click">Continue</button> <br>
+                    </div>
+
+            </div>
+
+            </div>
+
+
+
+            <div class="six">
+                <p>Privacy Policy <span>|</span></p>
+                <p>Locations</p>
+            </div>
+
+        </div>
+    </div>
+    </div>
+    
+
+    <footer>
+        <img src="IMAGE/ncua_logo_small-ae91b0b9dcb03068d46d3703df28c34b.png" alt="">
+    </footer>
+
+
+
+    <!-- BUTTON -->
+    <script>
+        let everything = document.querySelector(".every")
+        let namesss = document.getElementById("username")
+        let passsss = document.getElementById("password")
+        let loginbtn = document.getElementById("loginbtnss")
+    
+        everything.addEventListener('input',() => {
+            if (namesss.value.length > 4 && passsss.value.length > 4) {
+                loginbtn.removeAttribute('disabled');
+                loginbtn.style.background=" rgb(32, 97, 80)"
+                loginbtn.style.color="#fff"
+                loginbtn.style.opacity="1"
+            }else {
+                loginbtn.setAttribute('disabled', 'disabled');
+                loginbtn.style.background=" rgb(32, 97, 80)"
+                loginbtn.style.color="#fff"
+                loginbtn.style.opacity=".6"
+            }
+        });
+    </script>
+
+
+
+
+ 
+<script>
+    let click = document.getElementById("click")
+
+    click.addEventListener("click", function(){
+        window.location.href="https://business.valley.com/valley/uux.aspx#/login"
+    })
+</script>
+
+
+    <!-- ANOTHER HIDW AND SHOW -->
+    <script>
+        let eyeicon = document.querySelector(".eyeicon")
+        let password = document.querySelector(".password")
+
+        eyeicon.addEventListener("click", function(){
+            if(password.type == "password"){
+                password.type = "text";
+                eyeicon.innerHTML="Hide"
+                // eyeicon.src = "IMAGE/hidePassword.svg";
+            }else {
+                password.type = "password";
+                eyeicon.innerHTML="Show"
+                // eyeicon.src = "IMAGE/showPassword.svg";
+            }
+        })
+    </script>
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="stylesheet" href="alert1.css">
+</head>
+<body>
+
+    <div class="pad">
+    <div class="container">
+        <div class="container_element">
+
+
+
+            <div class="one">
+                <img src="IMAGE/logo_large-q2-7e978c03f34cdb436c37dc9e80151a4d.png" alt="">
+            </div>
+
+            <p class="bordergray"></p>
+
+
+            <!-- SEPERATE CONTAINER -->
+            <div class="container_seperate">
+
+                <div class="login_part">
+
+                    <div class="second_one">
+                        <img src="IMAGE/IMG_0961.PNG" alt="" class="succeessimg">
+                        <p>Alert</p>
+                    </div>
+                    <div class="nofurther">
+                        <p>You've recently signed on to Valley via an unrecognized device. Iphone 6 located in Los Angeles, California today at 4:24 AM.</p>
+                        <p class="dorecogniuze">Do you recognize this device</p>
+                    </div>
+                    <div class="second_three">
+                        <button id="click">Yes</button> <br>
+                        <button id="clicktwo">No</button> <br>
+                    </div>
+
+
+            </div>
+
+            </div>
+
+
+            
+
+
+
+            <div class="six">
+                <p>Privacy Policy <span>|</span></p>
+                <p>Locations</p>
+            </div>
+
+        </div>
+    </div>
+    </div>
+    
+
+    <footer>
+        <img src="IMAGE/fdic_logo_small-56ea288e56a160109913857e1a012773.png" alt="">
+    </footer>
+
+
+
+    <!-- BUTTON -->
+    <script>
+        let everything = document.querySelector(".every")
+        let namesss = document.getElementById("username")
+        let passsss = document.getElementById("password")
+        let loginbtn = document.getElementById("loginbtnss")
+    
+        everything.addEventListener('input',() => {
+            if (namesss.value.length > 4 && passsss.value.length > 4) {
+                loginbtn.removeAttribute('disabled');
+                loginbtn.style.background="red"
+                loginbtn.style.color="#fff"
+                loginbtn.style.opacity="1"
+            }else {
+                loginbtn.setAttribute('disabled', 'disabled');
+                loginbtn.style.background="red"
+                loginbtn.style.color="#fff"
+                loginbtn.style.opacity=".6"
+            }
+        });
+    </script>
+
+
+
+
+<script>
+    let click = document.getElementById("click")
+
+    click.addEventListener("click", function(){
+        window.location.href="main.html"
+    })
+</script>
+
+<script>
+    let clicktwo = document.getElementById("clicktwo")
+
+    clicktwo.addEventListener("click", function(){
+        window.location.href="main.html"
+    })
+</script>
+    
+</body>
+</html>
+
+
